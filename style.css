@@ -105,3 +105,64 @@ a{
 }
 
 
+
+/* Main */
+
+.wrapper{
+    margin: 0 auto;
+    width: 1200px;
+    padding: 150px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+
+.card{
+    width: calc(100% / 3 - (40px / 3));
+    position: relative;
+    margin-bottom: 100px;
+}
+
+
+.alternative-img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+
+.card:hover .alternative-img{
+    display: block;
+}
+
+
+.heart-label:hover{
+    color: red;
+}
+
+
+img{
+    width: 100%;
+}
+
+
+.card h6{
+    font-size: 20px;
+}
+
+
+.price{
+    color: red;
+    font-weight: 800;
+
+}
+
+
+.old-price{
+    color: black;
+    text-decoration: line-through;
+}
